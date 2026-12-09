@@ -1,0 +1,17 @@
+# Exclude source archive, agent skills, design docs, and extra workspace files
+Past Work/
+.agent/
+.agents/
+DESIGN.md
+motion-audits/
+
+# OS, editor, and temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+.vscode/
+.idea/
+node_modules/
+__pycache__/
