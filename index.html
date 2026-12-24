@@ -1,249 +1,211 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#02033B">
-  <title>Gilbert John Meñoza — Video, Motion &amp; Data Analytics</title>
-  <meta name="description" content="Gilbert John D. Meñoza — video editor, motion designer, LED stage visual designer, and applied economics data analyst based in Davao City, Philippines.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Gilbert John Meñoza | Video Editor &amp; Motion Graphics Designer</title>
+  <meta name="description" content="Portfolio of Gilbert John Meñoza, video editor and motion graphics designer in Davao City, Philippines. Event opening billboards, YouTube edits, live visuals, and responsive HTML websites.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Gilbert John Meñoza | Video Editor &amp; Motion Graphics Designer">
+  <meta property="og:description" content="Video editing, motion graphics, live production, and responsive HTML websites from Davao City, Philippines.">
+  <meta property="og:image" content="assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Gilbert John Meñoza | Video Editor &amp; Motion Graphics Designer">
+  <meta name="twitter:description" content="Video editing, motion graphics, live production, and responsive HTML websites from Davao City, Philippines.">
+  <meta name="twitter:image" content="assets/og-image.png">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;1,300&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
-<body>
+<body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
-  <p class="sr-only" id="announcer" aria-live="polite" aria-atomic="true"></p>
 
-  <!-- A. Minimal top bar -->
-  <header class="topbar">
-    <div class="wrap topbar__inner">
-      <a class="brand" href="#top" aria-label="Gilbert John Meñoza, back to top">
-        <span class="brand__mark" aria-hidden="true">GM</span>
-        <span class="brand__name" translate="no">Gilbert John Meñoza</span>
-      </a>
-      <nav class="topbar__nav" aria-label="Primary">
-        <a href="#work">Work</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-      </nav>
-      <button type="button" class="btn btn--pill btn--ghost" data-open-contact>Send a message</button>
+  <header>
+    <nav aria-label="Primary">
+      <a class="pill" href="#work">Work</a>
+      <a class="pill" href="#web">Websites</a>
+      <a class="pill" href="#about">About</a>
+      <a class="pill" href="#services">Services</a>
+    </nav>
+    <a class="brand-link" href="#top" aria-label="Gilbert John Meñoza home">
+      <img src="assets/logo/logo-signature-navy.png" alt="Gilbert John signature logo">
+    </a>
+    <div class="header-actions">
+      <span class="availability"><span class="availability-dot" aria-hidden="true"></span>Available for projects</span>
+      <a class="btn" href="#contact">Start a project</a>
     </div>
   </header>
 
   <main id="main">
-    <!-- B. Hero -->
-    <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="wrap hero__grid">
-        <div class="hero__copy">
-          <p class="eyebrow load-in" style="--i: 0"><span class="eyebrow__dot" aria-hidden="true"></span>Video &amp; Motion Graphics · Data Analytics</p>
+    <section class="dark">
+      <img class="full" src="assets/logo/logo-full-white.png" alt="Gj, Creative Tech, Digital Media">
+      <h1>Video and motion that <em>holds the room.</em></h1>
+      <p>I edit YouTube and event videos, animate opening billboards, and run live visuals. Based in Davao City, Philippines, and working with remote clients.</p>
+      <p class="hero-meta">Video Editing, Motion Graphics, Live Production, YouTube, Web</p>
+      <div class="row">
+        <a class="btn" href="#contact">Start a project</a>
+        <a href="assets/gilbert-john-menoza-cv.pdf" download id="cv">Download CV</a>
+      </div>
+    </section>
 
-          <h1 class="hero__title load-in" id="hero-title" style="--i: 1">
-            <span class="hero__name" translate="no">Gilbert John Meñoza</span>
-            <span class="hero__headline">Visual storytelling meets quantitative precision.</span>
-          </h1>
+    <div class="reel-wrap">
+      <div class="reel" id="reel" aria-label="Selected motion and video preview reel">
+        <div class="track" id="track"></div>
+      </div>
+      <div class="reel-controls">
+        <button type="button" class="f" id="pause" aria-pressed="false">Pause reel</button>
+      </div>
+    </div>
 
-          <p class="hero__lede load-in" style="--i: 2">
-            I edit documentary films, animate opening billboards, and run LED stage visuals for live events—then model the economics behind the story in R and Stata. Based in Davao City, Philippines.
-          </p>
-
-          <div class="stack load-in" style="--i: 3">
-            <p class="stack__label" id="stack-label">Core production &amp; analytics stack</p>
-            <ul class="stack__list" aria-labelledby="stack-label">
-              <li>Premiere Pro</li>
-              <li>After Effects</li>
-              <li>RStudio</li>
-              <li>Stata</li>
-              <li>Excel</li>
-              <li>OBS</li>
-            </ul>
-          </div>
-
-          <div class="action-bar load-in" style="--i: 4">
-            <button type="button" class="btn btn--primary" data-open-contact>Send me a message</button>
-            <a class="action-bar__link" href="assets/gilbert-john-menoza-cv.pdf" download="gilbert-john-menoza-cv.pdf">
-              Download CV
-              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </a>
-          </div>
+    <section>
+      <h2>Selected <em>numbers</em></h2>
+      <div class="cols">
+        <div class="stat">
+          <p class="stat-num">350</p>
+          <p>participants at EMERGE Forum 2026</p>
         </div>
-
-        <!-- Layered media showcase stage -->
-        <div class="stage load-in load-in--stage" style="--i: 2">
-          <figure class="stage__reel">
-            <video
-              id="heroReel"
-              class="js-preview"
-              src="assets/previews/emerge-forum-promo-loop.mp4"
-              poster="assets/posters/emerge-forum-promo.jpg"
-              muted autoplay loop playsinline preload="metadata"
-              aria-label="Vertical promo reel edited for EMERGE Forum 2026"></video>
-            <figcaption class="stage__tag">EMERGE Forum promo · vertical edit</figcaption>
-          </figure>
-
-          <figure class="stage__chart" aria-labelledby="chart-title">
-            <figcaption>
-              <p class="chart__kicker">From my data animation</p>
-              <p class="chart__title" id="chart-title">Philippines 2024 balance of payments</p>
-              <p class="chart__unit">US$ billions</p>
-            </figcaption>
-            <ul class="chart" aria-label="Balance of payments components, 2024">
-              <li class="chart__row" style="--v: 68.7" data-dir="neg"><span class="chart__label">Goods</span><span class="chart__track"><span class="chart__bar"></span></span><span class="chart__value">−68.7</span></li>
-              <li class="chart__row" style="--v: 14.6" data-dir="pos"><span class="chart__label">Services</span><span class="chart__track"><span class="chart__bar"></span></span><span class="chart__value">+14.6</span></li>
-              <li class="chart__row" style="--v: 5.0" data-dir="pos"><span class="chart__label">Primary income</span><span class="chart__track"><span class="chart__bar"></span></span><span class="chart__value">+5.0</span></li>
-              <li class="chart__row" style="--v: 31.7" data-dir="pos"><span class="chart__label">Remittances</span><span class="chart__track"><span class="chart__bar"></span></span><span class="chart__value">+31.7</span></li>
-              <li class="chart__row chart__row--total" style="--v: 17.5" data-dir="neg"><span class="chart__label">Current account</span><span class="chart__track"><span class="chart__bar"></span></span><span class="chart__value">−17.5</span></li>
-            </ul>
-            <button type="button" class="chart__open" data-open-project="bop">Watch the explainer</button>
-          </figure>
-
-          <button type="button" class="stage__toggle" id="motionToggle" aria-pressed="false" aria-label="Pause video previews">
-            <svg class="icon-pause" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="6.5" y="5" width="3.6" height="14" rx="1" fill="currentColor"/><rect x="13.9" y="5" width="3.6" height="14" rx="1" fill="currentColor"/></svg>
-            <svg class="icon-play" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>
-          </button>
+        <div class="stat">
+          <p class="stat-num">50+</p>
+          <p>paper presentations at ICAS 2026</p>
+        </div>
+        <div class="stat">
+          <p class="stat-num">~400</p>
+          <p>registrants for a regional convention I promoted by email</p>
         </div>
       </div>
     </section>
 
-    <!-- C. Featured work accordion -->
-    <section class="works" id="work" aria-labelledby="works-title">
-      <div class="wrap">
-        <header class="works__head">
-          <h2 class="section-title" id="works-title">Selected works across motion &amp; data</h2>
-          <div class="filters" role="tablist" aria-label="Filter selected works">
-            <button type="button" role="tab" class="filters__tab" data-filter="all" aria-selected="true" aria-controls="accordion">All</button>
-            <button type="button" role="tab" class="filters__tab" data-filter="video" aria-selected="false" aria-controls="accordion" tabindex="-1">Video &amp; Motion</button>
-            <button type="button" role="tab" class="filters__tab" data-filter="data" aria-selected="false" aria-controls="accordion" tabindex="-1">Data Analytics</button>
-            <button type="button" role="tab" class="filters__tab" data-filter="graphics" aria-selected="false" aria-controls="accordion" tabindex="-1">Graphics &amp; LED</button>
-          </div>
-        </header>
+    <section id="work">
+      <h2>Selected <em>work</em></h2>
+      <div class="row" id="filters" role="group" aria-label="Filter projects by category"></div>
+      <div class="grid" id="grid"></div>
+    </section>
 
-        <ul class="accordion reveal" id="accordion" role="tabpanel" aria-label="Projects"></ul>
-        <noscript><p class="noscript">Enable JavaScript to browse the project gallery, or download the CV for a full list of work.</p></noscript>
+    <section id="web">
+      <h2>Websites built to be <em>used.</em></h2>
+      <p>Live HTML sites I designed and built. Open them and click around. Clear structure, readable on phones, and easy next steps for the visitor.</p>
+      <div class="web-grid">
+        <article class="web-card web-card--primary">
+          <img src="assets/work/web-noahide.webp" alt="Noahide Community, Inc. website homepage screenshot" loading="lazy">
+          <h3>Noahide Community, Inc.</h3>
+          <p>Teachings and video archive, short clips, kids page, events and locations.</p>
+          <a href="https://gjmenoza2.github.io/noahidecommunitydavao/" target="_blank" rel="noopener noreferrer">Visit live site</a>
+        </article>
+        <article class="web-card web-card--secondary">
+          <img src="assets/work/web-eyecontact.webp" alt="Eye Contact Optical website homepage screenshot" loading="lazy">
+          <h3>Eye Contact Optical, Toril, Davao City</h3>
+          <p>Services, eyewear gallery, appointment request by email, map, data privacy consent.</p>
+          <a href="https://gjmenoza2.github.io/Eye-Contact-Optical/" target="_blank" rel="noopener noreferrer">Visit live site</a>
+        </article>
       </div>
     </section>
 
-    <!-- D. Bio & portrait -->
-    <section class="about" id="about" aria-labelledby="about-title">
-      <div class="wrap about__grid">
-        <figure class="about__portrait reveal">
-          <img src="assets/portrait.jpg" width="1000" height="991" loading="lazy" decoding="async"
-               alt="Gilbert John Meñoza in a dark suit, pink shirt and striped tie against a charcoal studio backdrop">
-        </figure>
+    <section>
+      <h2>Every cut should <em>earn its second.</em></h2>
+      <p>I set the pace by what the viewer needs to see next. If a shot or a title does not make the point clearer, it goes.</p>
+    </section>
 
-        <div class="about__copy reveal">
-          <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>Background</p>
-          <h2 class="about__title" id="about-title">Trained in monetary economics. Fluent in the edit suite and the control booth.</h2>
-          <p>
-            I’m an Applied Economics student majoring in Monetary and Financial Economics at the University of Southeastern Philippines. My research work runs on R and Stata—trade-weighted spatial forecasting models for ASEAN currencies and equities, and mixed-methods impact evaluations for regional development programs.
-          </p>
-          <p>
-            The other half of my week happens behind the screen: editing highlight films and opening billboards in Premiere Pro and After Effects, designing wide-format LED visuals, and running live switching in OBS and Resolume for university, regional, and international events.
-          </p>
-          <ul class="roles" aria-label="Selected roles">
-            <li><span>Technical &amp; Creatives Head</span><span>6th International Conference on Arts &amp; Sciences</span></li>
-            <li><span>Head Organizer &amp; Main Animator</span><span>EMERGE Forum 2026</span></li>
-            <li><span>Technical Production &amp; Lead Editor</span><span>DOST-PCAARRD DPYSP Mindanao · CAEc-SERDAC</span></li>
-            <li><span>Technical Committee Head</span><span>LIKHA Production</span></li>
-            <li><span>Vice Governor</span><span>CAEc Local Council</span></li>
-          </ul>
-        </div>
+    <section id="about">
+      <h2>About <em>Gilbert</em></h2>
+      <div class="about-cols">
+        <img class="portrait" src="assets/portrait.webp" alt="Portrait of Gilbert John Meñoza" loading="lazy">
+        <p>I'm Gilbert, a video editor and motion designer from Davao City. I work on remote edits, YouTube channels and large live events. I'm also studying Monetary and Financial Economics at USeP, so I'm comfortable turning numbers into visuals people can follow.</p>
+        <ul id="time" aria-label="Experience timeline"></ul>
+        <ul aria-label="Leadership, education and recognition">
+          <li>Vice Governor, College of Applied Economics Local Council (2026)</li>
+          <li>Technical Committee Head, LIKHA Production (2026)</li>
+          <li>BS Economics, Monetary and Financial Economics, University of Southeastern Philippines</li>
+          <li>LIKHA Production Workshop Training</li>
+          <li>Top 2 in Pitching, Agrinnovate: Davao Startup Week Pre-Event (UP Mindanao, 2024)</li>
+        </ul>
       </div>
     </section>
 
-    <!-- E. Closing contact banner -->
-    <section class="closing" id="contact" aria-labelledby="contact-title">
-      <div class="wrap">
-        <div class="banner reveal">
-          <div class="banner__copy">
-            <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>Available for projects</p>
-            <h2 class="banner__title" id="contact-title">Have a film, a stage, or a dataset that needs a story?</h2>
-            <p class="banner__lede">Send a brief with your timeline and I’ll reply with scope and next steps.</p>
-          </div>
-          <div class="banner__actions">
-            <a class="btn btn--primary" href="mailto:giljmenoza@gmail.com?subject=Project%20inquiry%20for%20Gilbert%20John%20Me%C3%B1oza">Email giljmenoza@gmail.com</a>
-            <a class="btn btn--outline" href="assets/gilbert-john-menoza-cv.pdf" download="gilbert-john-menoza-cv.pdf">Download CV</a>
-            <ul class="banner__meta">
-              <li><a href="tel:+639672502903">+63 967 250 2903</a></li>
-              <li>Davao City, Philippines</li>
-              <li><button type="button" class="link-btn" id="copyEmail">Copy email address</button></li>
-            </ul>
-          </div>
+    <section id="services">
+      <h2>What I <em>do</em></h2>
+      <div class="cols">
+        <div class="service-item">
+          <h3>Video Editing</h3>
+          <p>Talking-head, pacing, B-roll, green screen keying.</p>
+        </div>
+        <div class="service-item">
+          <h3>Motion Graphics</h3>
+          <p>Kinetic 3D typography, title cards, opening billboards.</p>
+        </div>
+        <div class="service-item">
+          <h3>Live Production</h3>
+          <p>Switching and visuals with OBS, vMix, Resolume Arena.</p>
+        </div>
+        <div class="service-item">
+          <h3>Web Design</h3>
+          <p>Responsive HTML websites for communities and small businesses.</p>
+        </div>
+        <div class="service-item">
+          <h3>YouTube and Digital</h3>
+          <p>Channel management, thumbnails, SEO copy, HTML email, Wix updates.</p>
         </div>
       </div>
+      <p class="tools-note"><small>Canva Pro, Google Workspace, Asana, Loom</small></p>
+    </section>
+
+    <section id="faq">
+      <h2>Common <em>questions</em></h2>
+      <details>
+        <summary>Do you work remotely?</summary>
+        <p>Yes. I have edited for an international organization remotely.</p>
+      </details>
+      <details>
+        <summary>What software do you use?</summary>
+        <p>Premiere Pro and After Effects for editing and motion; OBS, vMix and Resolume Arena for live work.</p>
+      </details>
+      <details>
+        <summary>What should I send first?</summary>
+        <p>Your goal, footage or references, target platform and deadline.</p>
+      </details>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="wrap footer__inner">
-      <p>© 2026 Gilbert John D. Meñoza</p>
+  <footer class="dark" id="contact">
+    <h2>Have a film or a stage that needs <em>a story?</em></h2>
+    <form id="form">
+      <input id="n" name="name" type="text" placeholder="Name" aria-label="Name" required>
+      <input id="w" name="project" type="text" placeholder="What you need" aria-label="What you need" required>
+      <textarea id="m" name="message" rows="4" placeholder="Message" aria-label="Message"></textarea>
+      <div class="row">
+        <button type="submit" class="btn">Open my email app</button>
+        <button type="button" class="btn-ghost" id="copy-email">Copy email</button>
+      </div>
+    </form>
+    <div class="contact-meta">
+      <a href="mailto:giljmenoza@gmail.com?subject=Project%20inquiry">giljmenoza@gmail.com</a>
+      <span>+63 967 250 2903</span>
+      <span>Davao City, Philippines</span>
+      <a href="assets/gilbert-john-menoza-cv.pdf" download>Download CV</a>
+    </div>
+    <img class="full footer-logo" src="assets/logo/logo-full-white.png" alt="">
+    <div class="footer-bar">
+      <span>&copy; <span id="y"></span> Gilbert John Meñoza</span>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Use</a>
+      <a href="cookies.html">Cookie Policy</a>
       <a href="#top">Back to top</a>
     </div>
   </footer>
 
-  <!-- Project lightbox -->
-  <dialog class="lightbox" id="projectDialog" aria-labelledby="lbTitle">
-    <div class="lightbox__scrim" data-close></div>
-    <div class="lightbox__panel">
-      <div class="lightbox__bar">
-        <p class="lightbox__cat" id="lbCategory"></p>
-        <div class="lightbox__controls">
-          <button type="button" class="icon-btn" id="lbPrev" aria-label="Previous project">
-            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </button>
-          <button type="button" class="icon-btn" id="lbNext" aria-label="Next project">
-            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </button>
-          <button type="button" class="icon-btn" data-close aria-label="Close project">
-            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-          </button>
-        </div>
-      </div>
-      <div class="lightbox__body">
-        <div class="lightbox__media">
-          <div class="lightbox__stage" id="lbStage"></div>
-          <div class="lightbox__pills" id="lbPills" role="group" aria-label="Project media"></div>
-        </div>
-        <div class="lightbox__info">
-          <h2 class="lightbox__title" id="lbTitle"></h2>
-          <p class="lightbox__sub" id="lbSub"></p>
-          <p class="lightbox__desc" id="lbDesc"></p>
-          <h3 class="lightbox__label">Role</h3>
-          <p class="lightbox__role" id="lbRole"></p>
-          <h3 class="lightbox__label">Tools &amp; methods</h3>
-          <ul class="lightbox__tools" id="lbTools"></ul>
-        </div>
-      </div>
-    </div>
+  <dialog id="d" aria-labelledby="dt">
+    <div class="dialog-media" id="dmedia"></div>
+    <p class="dialog-category" id="dcat"></p>
+    <h3 id="dt"></h3>
+    <p id="db"></p>
+    <form method="dialog" class="row">
+      <button type="submit" class="btn">Close</button>
+    </form>
   </dialog>
 
-  <!-- Contact dialog -->
-  <dialog class="lightbox lightbox--compact" id="contactDialog" aria-labelledby="contactTitle">
-    <div class="lightbox__scrim" data-close></div>
-    <div class="lightbox__panel">
-      <div class="lightbox__bar">
-        <p class="lightbox__cat">New message</p>
-        <button type="button" class="icon-btn" data-close aria-label="Close message form">
-          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-        </button>
-      </div>
-      <form class="contact-form" id="contactForm">
-        <h2 class="lightbox__title" id="contactTitle">Tell me about your project</h2>
-        <p class="contact-form__hint">This opens your email app with the message ready to send to giljmenoza@gmail.com.</p>
-        <label for="cfName">Your name</label>
-        <input id="cfName" name="name" type="text" autocomplete="name" required placeholder="e.g. Maria Santos…">
-        <label for="cfTopic">What do you need?</label>
-        <input id="cfTopic" name="topic" type="text" autocomplete="off" required placeholder="e.g. Event OBB, LED visuals, data analysis…">
-        <label for="cfMessage">Message</label>
-        <textarea id="cfMessage" name="message" rows="4" autocomplete="off" required placeholder="Timeline, venue, deliverables…"></textarea>
-        <div class="contact-form__actions">
-          <button type="submit" class="btn btn--primary">Compose email</button>
-          <a class="action-bar__link" href="assets/gilbert-john-menoza-cv.pdf" download="gilbert-john-menoza-cv.pdf">Download CV</a>
-        </div>
-      </form>
-    </div>
-  </dialog>
-
-  <script src="script.js"></script>
+  <script src="data/projects.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
