@@ -29,20 +29,43 @@
 
   <main id="main" class="legal-main">
     <h1>Cookie Policy</h1>
-    <p class="updated">Last updated: December 24, 2026</p>
+    <p class="updated">Last updated: December 26, 2026</p>
 
-    <p>This portfolio website sets no cookies of its own. It does not use tracking cookies, analytics tools, or advertising cookies.</p>
+    <p>This website uses no advertising cookies and does not load analytics by default. It uses optional Google Analytics 4 cookies only after you click "Accept analytics" on the cookie banner.</p>
 
-    <h2>1. Video playback and embeds</h2>
+    <h2>1. Cookies and storage used on this site</h2>
+    <table class="cookie-table">
+      <thead>
+        <tr>
+          <th>Name / Service</th>
+          <th>Purpose</th>
+          <th>Type</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>gj_cookie_consent</code> (localStorage)</td>
+          <td>Remembers whether you accepted or declined analytics cookies so the banner does not keep reappearing.</td>
+          <td>Necessary preference</td>
+        </tr>
+        <tr>
+          <td><code>_ga</code>, <code>_ga_*</code> (Google Analytics 4)</td>
+          <td>Counts visits, unique visitors, and page views. Loaded <strong>only if you accept</strong> analytics on the cookie banner.</td>
+          <td>Optional analytics</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>2. Video playback and embeds</h2>
     <p>All portfolio video previews and project dialogs on this site play locally hosted video files. This site does not embed YouTube or other third-party video players, so no third-party video cookies are set when you browse or watch projects here.</p>
 
-    <h2>2. Why there is no cookie banner</h2>
-    <p>Because this site does not set non-essential cookies or run analytics scripts, no cookie consent banner is needed.</p>
+    <h2>3. Managing or withdrawing consent</h2>
+    <p>You can accept, decline, or change your choice at any time by clicking <strong>Cookie settings</strong> in the footer of any page, or by clearing cookies and site data in your browser settings. Declining or withdrawing stops Google Analytics from loading and clears any existing <code>_ga</code> cookies from your browser.</p>
 
-    <h2>3. External websites</h2>
+    <h2>4. External websites</h2>
     <p>If you click a link to an external website (such as a live client website listed in the Websites section), that external site may use its own cookies or storage under its own policies.</p>
 
-    <h2>4. Questions</h2>
+    <h2>5. Questions</h2>
     <p>If you have any questions about this Cookie Policy, email <a href="mailto:giljmenoza@gmail.com">giljmenoza@gmail.com</a>.</p>
   </main>
 
@@ -54,9 +77,11 @@
       <a href="privacy.html">Privacy Policy</a>
       <a href="terms.html">Terms of Use</a>
       <a href="cookies.html" aria-current="page">Cookie Policy</a>
+      <a href="#" data-cookie-settings>Cookie settings</a>
     </div>
   </footer>
 
   <script src="js/main.js"></script>
+  <script src="js/consent.js"></script>
 </body>
 </html>
