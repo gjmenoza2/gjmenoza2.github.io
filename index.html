@@ -15,191 +15,365 @@
   <meta name="twitter:image" content="assets/og-image.png">
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="icon" href="assets/favicon.ico" sizes="any">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/styles.css?v=3">
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
-  <header>
-    <nav aria-label="Primary">
-      <a class="pill" href="#work">Work</a>
-      <a class="pill" href="#web">Websites</a>
-      <a class="pill" href="#about">About</a>
-      <a class="pill" href="#services">Services</a>
+  <header class="site-header" id="site-header">
+    <nav class="site-nav" aria-label="Primary">
+      <a class="nav-link" href="#work">Work</a>
+      <a class="nav-link" href="#web">Websites</a>
+      <a class="nav-link" href="#services">Capabilities</a>
+      <a class="nav-link" href="#about">About</a>
     </nav>
     <a class="brand-link" href="#top" aria-label="Gilbert John Meñoza home">
-      <img src="assets/logo/logo-signature-navy.png" alt="Gilbert John signature logo">
+      <img class="brand-logo-light" src="assets/logo/logo-signature-white.png" alt="Gilbert John signature logo">
+      <img class="brand-logo-dark" src="assets/logo/logo-signature-navy.png" alt="" aria-hidden="true">
     </a>
     <div class="header-actions">
       <span class="availability"><span class="availability-dot" aria-hidden="true"></span>Available for projects</span>
-      <a class="btn" href="#contact">Start a project</a>
+      <a class="btn header-cta" href="#contact">Start a project</a>
     </div>
   </header>
 
   <main id="main">
-    <section class="dark">
-      <img class="full" src="assets/logo/logo-full-white.png" alt="Gj, Creative Tech, Digital Media">
-      <h1>Video and motion that holds the room.</h1>
-      <p>I edit YouTube and event videos, animate opening billboards, and run live visuals. Based in Davao City, Philippines, and working with remote clients.</p>
-      <p class="hero-meta">Video Editing, Motion Graphics, Live Production, YouTube, Web</p>
-      <div class="row">
-        <a class="btn" href="#contact">Start a project</a>
-        <a href="assets/gilbert-john-menoza-cv.pdf" download id="cv">Download CV</a>
+    <!-- ===================================================================
+         HERO: Full-bleed Obsidian Architecture + Interactive 3D Reel
+         =================================================================== -->
+    <section class="hero surface-dark" id="hero" data-parallax-section>
+      <div class="hero-grid-bg" data-parallax-layer data-speed="-0.14" aria-hidden="true"></div>
+
+      <div class="wrap hero-main">
+        <div class="hero-top">
+          <img class="hero-lockup" src="assets/logo/logo-full-white.png" alt="Gjmeñoza, Creative Tech, Digital Media">
+          <span class="hero-location">Davao City, Philippines · Remote Worldwide</span>
+        </div>
+
+        <div class="hero-body">
+          <h1 data-hero-reveal>Video and motion that holds the room.</h1>
+          <div class="hero-aside" data-hero-fade>
+            <p>I edit YouTube and event videos, animate opening billboards, and run live visuals. Based in Davao City, Philippines, and working with remote clients.</p>
+            <p class="hero-disciplines">Video Editing · Motion Graphics · Live Production · YouTube · Web</p>
+            <div class="hero-actions">
+              <a class="btn" href="#contact">Start a project</a>
+              <a class="hero-cv" href="assets/gilbert-john-menoza-cv.pdf" download id="cv">Download CV</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="reel-section" id="reel-section">
+        <div class="reel-stage" id="reel-stage">
+          <div class="reel" id="reel" aria-label="Selected motion and video preview reel">
+            <div class="track" id="track"></div>
+          </div>
+        </div>
+        <div class="reel-bar">
+          <span>Interactive reel · Hover or click any frame to watch</span>
+          <button type="button" id="pause" aria-pressed="false">Pause reel</button>
+        </div>
       </div>
     </section>
 
-    <div class="reel-wrap">
-      <div class="reel" id="reel" aria-label="Selected motion and video preview reel">
-        <div class="track" id="track"></div>
-      </div>
-      <div class="reel-controls">
-        <button type="button" class="f" id="pause" aria-pressed="false">Pause reel</button>
-      </div>
-    </div>
-
-    <section>
-      <h2>Selected numbers</h2>
-      <div class="cols">
-        <div class="stat">
-          <p class="stat-num">350</p>
-          <p>participants at EMERGE Forum 2026</p>
-        </div>
-        <div class="stat">
-          <p class="stat-num">50+</p>
-          <p>paper presentations at ICAS 2026</p>
-        </div>
-        <div class="stat">
-          <p class="stat-num">~400</p>
-          <p>registrants for a regional convention I promoted by email</p>
+    <!-- ===================================================================
+         SELECTED NUMBERS: Architectural Metrics Rail
+         =================================================================== -->
+    <section class="metrics-section" data-story-section aria-label="Selected numbers">
+      <div class="wrap">
+        <span class="eyebrow" data-reveal-item>Selected numbers</span>
+        <div class="metrics-grid">
+          <div class="stat" data-reveal-item>
+            <p class="stat-num" data-count-to="350">350</p>
+            <p>participants at EMERGE Forum 2026</p>
+          </div>
+          <div class="stat" data-reveal-item>
+            <p class="stat-num" data-count-to="50" data-count-suffix="+">50+</p>
+            <p>paper presentations at ICAS 2026</p>
+          </div>
+          <div class="stat" data-reveal-item>
+            <p class="stat-num" data-count-to="400" data-count-prefix="~">~400</p>
+            <p>registrants for a regional convention I promoted by email</p>
+          </div>
+          <div class="stat" data-reveal-item>
+            <p class="stat-num" data-count-to="5000" data-count-suffix="+">5,000+</p>
+            <p>organic Facebook views within hours on repurposed lecture reels</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="work">
-      <h2>Selected work</h2>
-      <div class="row" id="filters" role="group" aria-label="Filter projects by category"></div>
-      <div class="grid" id="grid"></div>
-    </section>
-
-    <section id="web">
-      <h2>Websites built to be used.</h2>
-      <p>Live HTML sites I designed and built. Open them and click around. Clear structure, readable on phones, and easy next steps for the visitor.</p>
-      <div class="web-grid">
-        <article class="web-card web-card--primary">
-          <img src="assets/work/web-noahide.webp" alt="Noahide Community, Inc. website homepage screenshot" loading="lazy">
-          <h3>Noahide Community, Inc.</h3>
-          <p>Teachings and video archive, short clips, kids page, events and locations.</p>
-          <a href="https://gjmenoza2.github.io/noahidecommunitydavao/" target="_blank" rel="noopener noreferrer">Visit live site</a>
-        </article>
-        <article class="web-card web-card--secondary">
-          <img src="assets/work/web-eyecontact.webp" alt="Eye Contact Optical website homepage screenshot" loading="lazy">
-          <h3>Eye Contact Optical, Toril, Davao City</h3>
-          <p>Services, eyewear gallery, appointment request by email, map, data privacy consent.</p>
-          <a href="https://gjmenoza2.github.io/Eye-Contact-Optical/" target="_blank" rel="noopener noreferrer">Visit live site</a>
-        </article>
+    <!-- ===================================================================
+         01 / SELECTED WORK: 4x4 Grid with 3D Perspective Cards + Lightbox
+         =================================================================== -->
+    <section class="section" id="work">
+      <div class="wrap">
+        <div class="work-header" data-story-section>
+          <div>
+            <span class="eyebrow" data-reveal-item>01 / Selected work</span>
+            <h2 data-split-reveal>Selected work</h2>
+          </div>
+          <div class="filters" id="filters" role="group" aria-label="Filter projects by category" data-reveal-item></div>
+        </div>
+        <div class="grid" id="grid"></div>
       </div>
     </section>
 
-    <section id="about">
-      <h2>About Gilbert</h2>
-      <div class="about-cols">
-        <img class="portrait" src="assets/portrait.webp" alt="Portrait of Gilbert John Meñoza" loading="lazy">
-        <p>I'm Gilbert, a video editor and motion designer from Davao City. I work on remote edits, YouTube channels and large live events. I'm also studying Monetary and Financial Economics at USeP, so I'm comfortable turning numbers into visuals people can follow.</p>
-        <ul id="time" aria-label="Experience timeline"></ul>
-        <ul aria-label="Leadership, education and recognition">
-          <li>Vice Governor, College of Applied Economics Local Council (2026)</li>
-          <li>Technical Committee Head, LIKHA Production (2026)</li>
-          <li>BS Economics, Monetary and Financial Economics, University of Southeastern Philippines</li>
-          <li>LIKHA Production Workshop Training</li>
-          <li>Top 2 in Pitching, Agrinnovate: Davao Startup Week Pre-Event (UP Mindanao, 2024)</li>
-        </ul>
+    <!-- ===================================================================
+         02 / LIVE WEBSITES: Sticky Card Stack with Scale-on-Scroll Media
+         =================================================================== -->
+    <section class="section web-section" id="web">
+      <div class="wrap">
+        <div class="web-intro" data-story-section>
+          <div>
+            <span class="eyebrow" data-reveal-item>02 / Live websites</span>
+            <h2 data-split-reveal>Websites built to be used.</h2>
+          </div>
+          <p class="lead" data-reveal-item>Live HTML sites I designed and built. Open them and click around. Clear structure, readable on phones, and easy next steps for the visitor.</p>
+        </div>
+
+        <div class="web-showcase" data-story-section>
+          <!-- Left Copy: Noahide Community, Inc. (relative to Laptop) -->
+          <div class="web-copy web-copy--left" data-reveal-item data-web-target="laptop">
+            <p class="web-card-tag">01 · Desktop Web Build</p>
+            <h3>Noahide Community, Inc.</h3>
+            <p>Teachings and video archive, short clips, kids page, events and locations. Six-page responsive build with RA 10173 privacy compliance.</p>
+            <a class="web-card-link" href="https://gjmenoza2.github.io/noahidecommunitydavao/" target="_blank" rel="noopener noreferrer">
+              <span>Visit live site</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg>
+            </a>
+          </div>
+
+          <!-- Center Unified 3D Hardware Composition: Laptop + Overlapping Foreground Phone -->
+          <div class="web-composition-scene" data-device-scene data-reveal-item>
+            <div class="web-composition-stage" data-device-tilt>
+              <a class="device-wrap mockup-laptop" data-device-item="laptop" href="https://gjmenoza2.github.io/noahidecommunitydavao/" target="_blank" rel="noopener noreferrer" aria-label="Open Noahide Community, Inc. live desktop website">
+                <div class="laptop-lid">
+                  <span class="laptop-camera" aria-hidden="true"></span>
+                  <div class="laptop-screen">
+                    <img src="assets/work/web-noahide.webp" alt="Noahide Community, Inc. desktop website preview" loading="lazy">
+                  </div>
+                </div>
+                <div class="laptop-base" aria-hidden="true">
+                  <span class="laptop-notch"></span>
+                </div>
+              </a>
+
+              <a class="device-wrap mockup-phone" data-device-item="phone" href="https://gjmenoza2.github.io/Eye-Contact-Optical/" target="_blank" rel="noopener noreferrer" aria-label="Open Eye Contact Optical live mobile website">
+                <div class="phone-frame">
+                  <span class="phone-pill" aria-hidden="true"></span>
+                  <div class="phone-screen">
+                    <img src="assets/work/web-eyecontact-mobile.webp" alt="Eye Contact Optical mobile website preview" loading="lazy">
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Copy: Eye Contact Optical (relative to Smartphone) -->
+          <div class="web-copy web-copy--right" data-reveal-item data-web-target="phone">
+            <p class="web-card-tag">02 · Mobile-First &amp; 3D</p>
+            <h3>Eye Contact Optical, Toril, Davao City</h3>
+            <p>Services, eyewear gallery, appointment request by email, map, and data privacy consent. Built with Three.js 3D hero, GSAP Flip transitions, and review JSON.</p>
+            <a class="web-card-link" href="https://gjmenoza2.github.io/Eye-Contact-Optical/" target="_blank" rel="noopener noreferrer">
+              <span>Visit live site</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg>
+            </a>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section id="services">
-      <h2>What I do</h2>
-      <div class="cols">
-        <div class="service-item">
-          <h3>Video Editing</h3>
-          <p>Talking-head, pacing, B-roll, green screen keying.</p>
+    <!-- ===================================================================
+         03 / CAPABILITIES: Dark Architectural Contrast Section
+         =================================================================== -->
+    <section class="section section--dark surface-dark" id="services" data-story-section>
+      <div class="wrap services-layout">
+        <div class="services-sticky">
+          <span class="eyebrow" data-reveal-item>03 / Capabilities</span>
+          <h2 data-split-reveal>What I do</h2>
+          <p class="lead" data-reveal-item>Post-production editing, venue-scale motion graphics, live event visuals, and coded websites built for speed and clarity.</p>
+          <p class="tools-note" data-reveal-item>Workflow tools: Premiere Pro · After Effects · OBS · vMix · Resolume Arena · Canva Pro · Google Workspace · Asana · Loom</p>
         </div>
-        <div class="service-item">
-          <h3>Motion Graphics</h3>
-          <p>Kinetic 3D typography, title cards, opening billboards.</p>
-        </div>
-        <div class="service-item">
-          <h3>Live Production</h3>
-          <p>Switching and visuals with OBS, vMix, Resolume Arena.</p>
-        </div>
-        <div class="service-item">
-          <h3>Web Design</h3>
-          <p>Responsive HTML websites for communities and small businesses.</p>
-        </div>
-        <div class="service-item">
-          <h3>YouTube and Digital</h3>
-          <p>Channel management, thumbnails, SEO copy, HTML email, Wix updates.</p>
+
+        <div class="services-list">
+          <div class="service-row" data-reveal-item>
+            <span class="service-num">01</span>
+            <h3>Video Editing</h3>
+            <p>Talking-head, pacing, B-roll, green screen keying.</p>
+          </div>
+          <div class="service-row" data-reveal-item>
+            <span class="service-num">02</span>
+            <h3>Motion Graphics</h3>
+            <p>Kinetic 3D typography, title cards, opening billboards.</p>
+          </div>
+          <div class="service-row" data-reveal-item>
+            <span class="service-num">03</span>
+            <h3>Live Production</h3>
+            <p>Switching and visuals with OBS, vMix, Resolume Arena.</p>
+          </div>
+          <div class="service-row" data-reveal-item>
+            <span class="service-num">04</span>
+            <h3>Web Design</h3>
+            <p>Responsive HTML websites for communities and small businesses.</p>
+          </div>
+          <div class="service-row" data-reveal-item>
+            <span class="service-num">05</span>
+            <h3>YouTube and Digital</h3>
+            <p>Channel management, thumbnails, SEO copy, HTML email, Wix updates.</p>
+          </div>
         </div>
       </div>
-      <p class="tools-note"><small>Canva Pro, Google Workspace, Asana, Loom</small></p>
     </section>
 
-    <section id="faq">
-      <h2>Common questions</h2>
-      <details>
-        <summary>Do you work remotely?</summary>
-        <p>Yes. I have edited for an international organization remotely.</p>
-      </details>
-      <details>
-        <summary>What software do you use?</summary>
-        <p>Premiere Pro and After Effects for editing and motion; OBS, vMix and Resolume Arena for live work.</p>
-      </details>
-      <details>
-        <summary>What should I send first?</summary>
-        <p>Your goal, footage or references, target platform and deadline.</p>
-      </details>
+    <!-- ===================================================================
+         04 / ABOUT GILBERT: Sticky Portrait + Scale Reveal + Timeline
+         =================================================================== -->
+    <section class="section" id="about" data-story-section>
+      <div class="wrap">
+        <span class="eyebrow" data-reveal-item>04 / Background</span>
+        <h2 data-split-reveal>About Gilbert</h2>
+
+        <div class="about-grid">
+          <div class="portrait-frame">
+            <img class="portrait" src="assets/portrait.webp" alt="Portrait of Gilbert John Meñoza" loading="lazy" data-scale-media>
+          </div>
+
+          <div class="about-content">
+            <p class="about-bio" data-reveal-item>I'm Gilbert, a video editor and motion designer from Davao City. I work on remote edits, YouTube channels and large live events. I'm also studying Monetary and Financial Economics at USeP, so I'm comfortable turning numbers into visuals people can follow.</p>
+
+            <div class="about-list-group" data-reveal-item>
+              <h3>Experience timeline</h3>
+              <ul class="clean-list" id="time" aria-label="Experience timeline"></ul>
+            </div>
+
+            <div class="about-list-group" data-reveal-item>
+              <h3>Leadership, education and recognition</h3>
+              <ul class="clean-list" aria-label="Leadership, education and recognition">
+                <li>Vice Governor, College of Applied Economics Local Council (2026)</li>
+                <li>Technical Committee Head, LIKHA Production (2026)</li>
+                <li>BS Economics, Monetary and Financial Economics, University of Southeastern Philippines</li>
+                <li>LIKHA Production Workshop Training</li>
+                <li>Top 2 in Pitching, Agrinnovate: Davao Startup Week Pre-Event (UP Mindanao, 2024)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         05 / COMMON QUESTIONS: Minimal Accordion
+         =================================================================== -->
+    <section class="section faq-section" id="faq" data-story-section>
+      <div class="wrap faq-layout">
+        <div>
+          <span class="eyebrow" data-reveal-item>05 / Questions</span>
+          <h2 data-split-reveal>Common questions</h2>
+        </div>
+
+        <div class="faq-list" data-reveal-item>
+          <details>
+            <summary>
+              <span>Do you work remotely?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+            </summary>
+            <p>Yes. I have edited for an international organization remotely.</p>
+          </details>
+          <details>
+            <summary>
+              <span>What software do you use?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+            </summary>
+            <p>Premiere Pro and After Effects for editing and motion; OBS, vMix and Resolume Arena for live work.</p>
+          </details>
+          <details>
+            <summary>
+              <span>What should I send first?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+            </summary>
+            <p>Your goal, footage or references, target platform and deadline.</p>
+          </details>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer class="dark" id="contact">
-    <h2>Have a film or a stage that needs a story?</h2>
-    <form id="form">
-      <input id="n" name="name" type="text" placeholder="Name" aria-label="Name" required>
-      <input id="w" name="project" type="text" placeholder="What you need" aria-label="What you need" required>
-      <textarea id="m" name="message" rows="4" placeholder="Message" aria-label="Message"></textarea>
-      <div class="row">
-        <button type="submit" class="btn">Open my email app</button>
-        <button type="button" class="btn-ghost" id="copy-email">Copy email</button>
-      </div>
-    </form>
-    <div class="contact-meta">
-      <a href="mailto:giljmenoza@gmail.com?subject=Project%20inquiry">giljmenoza@gmail.com</a>
-      <span>+63 967 250 2903</span>
-      <span>Davao City, Philippines</span>
-      <a href="assets/gilbert-john-menoza-cv.pdf" download>Download CV</a>
-    </div>
-    <img class="full footer-logo" src="assets/logo/logo-full-white.png" alt="">
-    <div class="footer-bar">
-      <span>&copy; <span id="y"></span> Gilbert John Meñoza</span>
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="terms.html">Terms of Use</a>
-      <a href="cookies.html">Cookie Policy</a>
-      <a href="#" data-cookie-settings>Cookie settings</a>
-      <a href="#top">Back to top</a>
-    </div>
-  </footer>
+  <!-- =====================================================================
+       KINETIC CURTAIN REVEAL FOOTER & CONTACT
+       ===================================================================== -->
+  <div class="footer-outer">
+    <footer class="site-footer surface-dark" id="contact" data-footer-parallax>
+      <div class="wrap">
+        <div class="contact-grid">
+          <div>
+            <span class="eyebrow">Contact</span>
+            <h2>Have a film or a stage that needs a story?</h2>
+            <div class="contact-details">
+              <a href="mailto:giljmenoza@gmail.com?subject=Project%20inquiry">giljmenoza@gmail.com</a>
+              <span>+63 967 250 2903</span>
+              <span>Davao City, Philippines</span>
+              <a href="assets/gilbert-john-menoza-cv.pdf" download>Download CV (PDF)</a>
+            </div>
+          </div>
 
+          <form id="form">
+            <input id="n" name="name" type="text" placeholder="Name" aria-label="Name" required>
+            <input id="w" name="project" type="text" placeholder="What you need" aria-label="What you need" required>
+            <textarea id="m" name="message" rows="4" placeholder="Message" aria-label="Message"></textarea>
+            <div class="form-actions">
+              <button type="submit" class="btn">Open my email app</button>
+              <button type="button" class="btn-ghost" id="copy-email">Copy email</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="footer-bottom">
+          <img class="footer-logo" src="assets/logo/logo-full-white.png" alt="Gjmeñoza, Creative Tech, Digital Media">
+          <div class="footer-bar">
+            <span>&copy; <span id="y"></span> Gilbert John Meñoza</span>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms of Use</a>
+            <a href="cookies.html">Cookie Policy</a>
+            <a href="#" data-cookie-settings>Cookie settings</a>
+            <a href="#top">Back to top</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- =====================================================================
+       PROJECT LIGHTBOX DIALOG (Full Video / High-Res Viewer)
+       ===================================================================== -->
   <dialog id="d" aria-labelledby="dt">
-    <div class="dialog-media" id="dmedia"></div>
-    <p class="dialog-category" id="dcat"></p>
-    <h3 id="dt"></h3>
-    <p id="db"></p>
-    <form method="dialog" class="row">
-      <button type="submit" class="btn">Close</button>
-    </form>
+    <div class="dialog-inner">
+      <div class="dialog-media" id="dmedia"></div>
+      <div class="dialog-body">
+        <p class="dialog-category" id="dcat"></p>
+        <div class="dialog-head">
+          <h3 id="dt"></h3>
+        </div>
+        <p class="dialog-summary" id="db"></p>
+        <div class="dialog-footer">
+          <div class="dialog-nav">
+            <button type="button" class="dialog-btn" id="dprev">Previous</button>
+            <button type="button" class="dialog-btn" id="dnext">Next</button>
+          </div>
+          <form method="dialog">
+            <button type="submit" class="dialog-close">Close</button>
+          </form>
+        </div>
+      </div>
+    </div>
   </dialog>
 
-  <script src="data/projects.js"></script>
-  <script src="js/main.js"></script>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/vendor/lenis.min.js"></script>
+  <script src="data/projects.js?v=3"></script>
+  <script src="js/main.js?v=3"></script>
   <script src="js/consent.js"></script>
 </body>
 </html>

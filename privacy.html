@@ -9,27 +9,29 @@
   <link rel="icon" href="assets/favicon.ico" sizes="any">
   <link rel="stylesheet" href="css/styles.css">
 </head>
-<body id="top">
+<body id="top" class="legal-page">
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <header>
-    <nav aria-label="Primary">
-      <a class="pill" href="index.html#work">Work</a>
-      <a class="pill" href="index.html#web">Websites</a>
-      <a class="pill" href="index.html#about">About</a>
-      <a class="pill" href="index.html#services">Services</a>
+  <header class="site-header is-light">
+    <nav class="site-nav" aria-label="Primary">
+      <a class="nav-link" href="index.html#work">Work</a>
+      <a class="nav-link" href="index.html#web">Websites</a>
+      <a class="nav-link" href="index.html#services">Capabilities</a>
+      <a class="nav-link" href="index.html#about">About</a>
     </nav>
     <a class="brand-link" href="index.html" aria-label="Back to Gilbert John Meñoza portfolio">
-      <img src="assets/logo/logo-signature-navy.png" alt="Gilbert John signature logo">
+      <img class="brand-logo-light" src="assets/logo/logo-signature-white.png" alt="" aria-hidden="true">
+      <img class="brand-logo-dark" src="assets/logo/logo-signature-navy.png" alt="Gilbert John signature logo">
     </a>
     <div class="header-actions">
-      <a class="btn" href="index.html#contact">Start a project</a>
+      <a class="btn header-cta" href="index.html#contact">Start a project</a>
     </div>
   </header>
 
   <main id="main" class="legal-main">
+    <span class="eyebrow">Legal</span>
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: December 26, 2026</p>
+    <p class="updated">Last updated: December 27, 2026</p>
 
     <p>This Privacy Policy explains how this portfolio website, operated by Gilbert John Meñoza in Davao City, Philippines, handles personal information in line with the Philippine Data Privacy Act of 2012 (Republic Act No. 10173).</p>
 
@@ -38,12 +40,12 @@
     <p>If you choose to send that email, I receive the details you include (such as your name, email address, and project message) in my inbox. I use that information only to reply to your inquiry and discuss potential project work. I do not sell, rent, or share your contact details for marketing.</p>
 
     <h2>2. Third-party services loaded by this site</h2>
-    <p>This site does not use advertising trackers or embedded third-party video players. To host the site and measure optional traffic, it uses only these services:</p>
+    <p>This site does not use advertising trackers, external font CDNs, external script CDNs, or embedded third-party video players. To host the site and measure optional traffic, it uses only these services:</p>
     <ul>
       <li><strong>GitHub Pages:</strong> Hosts and serves the static files of this website. GitHub may log standard technical data, such as your IP address, browser type, and request time, for security and service delivery.</li>
-      <li><strong>Google Analytics 4 (GA4) — Optional, consent only:</strong> If you click "Accept analytics" on the cookie banner, this site loads Google Analytics 4 (operated by Google LLC) to count visits, see which pages and projects are viewed, and understand general referral sources and device types. Google may receive technical data such as your IP address, browser information, and page URLs. If you decline or do not choose, Google Analytics does not load. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a> for details.</li>
+      <li><strong>Google Analytics 4 (GA4, optional, consent only):</strong> If you click "Accept analytics" on the cookie banner, this site loads Google Analytics 4 (operated by Google LLC) to count visits, see which pages and projects are viewed, and understand general referral sources and device types. Google may receive technical data such as your IP address, browser information, and page URLs. If you decline or do not choose, Google Analytics does not load. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a> for details.</li>
     </ul>
-    <p>All typography and font files are self-hosted locally inside this site's repository, so visitor IP addresses are not sent to third-party font servers.</p>
+    <p>All typography, local font files (<code>.woff2</code>), and front-end animation scripts are self-hosted locally inside this site's repository, so visitor IP addresses are not sent to third-party font or CDN servers.</p>
 
     <h2>3. How long inquiries and analytics data are kept</h2>
     <p>Email inquiries and related correspondence are kept for up to 12 months from our last message, unless we enter into an active project that requires keeping project records longer or the law requires retention. If you accept analytics, Google Analytics 4 retains aggregated usage data according to the property's retention setting (2 or 14 months). You can withdraw analytics consent at any time using the <strong>Cookie settings</strong> link in the footer.</p>
@@ -53,15 +55,19 @@
     <p>To make a privacy request, email <a href="mailto:giljmenoza@gmail.com?subject=Privacy%20request">giljmenoza@gmail.com</a>. If you believe your data privacy rights have been violated and are not satisfied with my response, you may also file a complaint with the National Privacy Commission (NPC) of the Philippines at <a href="https://privacy.gov.ph" target="_blank" rel="noopener noreferrer">privacy.gov.ph</a>.</p>
   </main>
 
-  <footer class="dark">
-    <img class="full footer-logo" src="assets/logo/logo-full-white.png" alt="">
-    <div class="footer-bar">
-      <span>&copy; <span id="y"></span> Gilbert John Meñoza</span>
-      <a href="index.html">Home</a>
-      <a href="privacy.html" aria-current="page">Privacy Policy</a>
-      <a href="terms.html">Terms of Use</a>
-      <a href="cookies.html">Cookie Policy</a>
-      <a href="#" data-cookie-settings>Cookie settings</a>
+  <footer class="site-footer surface-dark">
+    <div class="wrap">
+      <div class="footer-bottom" style="padding-top:0">
+        <img class="footer-logo" src="assets/logo/logo-full-white.png" alt="Gjmeñoza, Creative Tech, Digital Media">
+        <div class="footer-bar">
+          <span>&copy; <span id="y"></span> Gilbert John Meñoza</span>
+          <a href="index.html">Home</a>
+          <a href="privacy.html" aria-current="page">Privacy Policy</a>
+          <a href="terms.html">Terms of Use</a>
+          <a href="cookies.html">Cookie Policy</a>
+          <a href="#" data-cookie-settings>Cookie settings</a>
+        </div>
+      </div>
     </div>
   </footer>
 

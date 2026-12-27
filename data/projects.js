@@ -7,7 +7,7 @@ window.PORTFOLIO_PROJECTS = [
     poster: "assets/work/gcash-ad-poster.webp",
     preview: "assets/work/gcash-ad-preview.mp4",
     video: "assets/work/gcash-ad-full.mp4",
-    reelWidth: 180,
+    reelWidth: 190,
     inReel: true,
     summary: "Self-initiated concept motion commercial exploring kinetic typography and product pacing.",
     timeline: null
@@ -20,7 +20,7 @@ window.PORTFOLIO_PROJECTS = [
     poster: "assets/work/apo-ni-lola-ad-poster.webp",
     preview: "assets/work/apo-ni-lola-ad-preview.mp4",
     video: "assets/work/apo-ni-lola-ad-full.mp4",
-    reelWidth: 200,
+    reelWidth: 190,
     inReel: true,
     summary: "Self-initiated concept ad for a Davao heritage delicacy brand, focused on bold framing and rhythm.",
     timeline: null
@@ -33,7 +33,7 @@ window.PORTFOLIO_PROJECTS = [
     poster: "assets/work/rdl-kojic-ad-poster.webp",
     preview: "assets/work/rdl-kojic-ad-preview.mp4",
     video: "assets/work/rdl-kojic-ad-full.mp4",
-    reelWidth: 180,
+    reelWidth: 175,
     inReel: false,
     summary: "Self-initiated concept product motion spot built for short-form social playback.",
     timeline: null
@@ -50,6 +50,48 @@ window.PORTFOLIO_PROJECTS = [
     inReel: true,
     summary: "Head Organizer and Main Animator. Kinetic 3D typography for venue-scale projection, 350 participants.",
     timeline: "EMERGE Forum 2026 Opening Billboard: Head Organizer and Main Animator"
+  },
+  {
+    id: "intended-for-good-v2",
+    title: "Intended for Good V2",
+    category: "Video Editing",
+    type: "video",
+    poster: "assets/work/intended-for-good-v2-poster.webp",
+    posterPosition: "center 45%",
+    preview: "assets/work/intended-for-good-v2-preview.mp4",
+    video: "assets/work/intended-for-good-v2-full.mp4",
+    reelWidth: 145,
+    inReel: true,
+    summary: "Talking-head and motion graphic short-form edit repurposed from a long-form church lecture. Part of a short-form series uploaded to the official Facebook page that garnered 5,000+ organic views within just a few hours.",
+    timeline: null
+  },
+  {
+    id: "why-corrupt-prosper-blue",
+    title: "Why the Corrupt Prosper",
+    category: "Video Editing",
+    type: "video",
+    poster: "assets/work/why-corrupt-prosper-blue-poster.webp",
+    posterPosition: "center 32%",
+    preview: "assets/work/why-corrupt-prosper-blue-preview.mp4",
+    video: "assets/work/why-corrupt-prosper-blue-full.mp4",
+    reelWidth: 145,
+    inReel: true,
+    summary: "Talking-head and motion graphic short-form edit repurposed from a long-form church sermon, pairing structured kinetic callouts with speaker pacing. Uploaded to the official Facebook page, reaching 5,000+ organic views within a few hours.",
+    timeline: null
+  },
+  {
+    id: "why-god-sent-the-flood",
+    title: "Why God Sent the Flood",
+    category: "Video Editing",
+    type: "video",
+    poster: "assets/work/why-god-sent-the-flood-poster.webp",
+    posterPosition: "center 30%",
+    preview: "assets/work/why-god-sent-the-flood-preview.mp4",
+    video: "assets/work/why-god-sent-the-flood-full.mp4",
+    reelWidth: 145,
+    inReel: true,
+    summary: "Talking-head and motion graphic short-form edit repurposed from a long-form church lecture with custom typography overlays and retention pacing. Part of the official Facebook rollout that garnered 5,000+ organic views within just a few hours.",
+    timeline: null
   },
   {
     id: "explainer",
@@ -72,7 +114,7 @@ window.PORTFOLIO_PROJECTS = [
     poster: "assets/work/dpysp-highlights-poster.webp",
     preview: "assets/work/dpysp-highlights-preview.mp4",
     video: "assets/work/dpysp-highlights-full.mp4",
-    reelWidth: 220,
+    reelWidth: 230,
     inReel: true,
     summary: "Technical Production and Media Editor. Official event highlights for a 3-week program with 20 scholars.",
     timeline: "DPYSP Mindanao Media, 2025: Technical Production and Media Editor"
@@ -109,7 +151,7 @@ window.PORTFOLIO_PROJECTS = [
     poster: "assets/work/hanukkah-3d-poster.webp",
     preview: "assets/work/hanukkah-3d-preview.mp4",
     video: "assets/work/hanukkah-3d-full.mp4",
-    reelWidth: 240,
+    reelWidth: 230,
     inReel: true,
     summary: "Self-initiated 3D character animation study exploring camera movement and lighting.",
     timeline: null
@@ -161,44 +203,6 @@ window.PORTFOLIO_PROJECTS = [
     reelWidth: 220,
     inReel: false,
     summary: "Event visual and stage screen graphic created for the College of Education pinning ceremony.",
-    timeline: null
-  },
-  {
-    id: "dpysp-tech",
-    title: "DPYSP Mindanao Technical Booth",
-    category: "Live Production",
-    type: "image",
-    poster: "assets/work/dpysp-tech.webp",
-    image: "assets/work/dpysp-tech.webp",
-    reelWidth: 220,
-    inReel: false,
-    summary: "On-site technical production, screen management, and live media playback during DPYSP Mindanao sessions.",
-    timeline: null
-  },
-  {
-    id: "emerge-forum-promo",
-    title: "EMERGE Forum Promo (vertical)",
-    category: "Motion",
-    type: "video",
-    poster: "assets/work/emerge-forum-promo-poster.webp",
-    preview: "assets/work/emerge-forum-promo-preview.mp4",
-    video: "assets/work/emerge-forum-promo-full.mp4",
-    reelWidth: 140,
-    inReel: true,
-    summary: "Short vertical promotional edit for EMERGE Forum. Fast-paced event teaser built for social feeds.",
-    timeline: null
-  },
-  {
-    id: "dpysp-obb",
-    title: "DPYSP Mindanao Opening Billboard",
-    category: "Motion",
-    type: "video",
-    poster: "assets/work/dpysp-obb-poster.webp",
-    preview: "assets/work/dpysp-obb-preview.mp4",
-    video: "assets/work/dpysp-obb-full.mp4",
-    reelWidth: 260,
-    inReel: true,
-    summary: "Opening billboard motion sequence for the Davao Peace and Youth Leadership Program in Mindanao.",
     timeline: null
   }
 ];
