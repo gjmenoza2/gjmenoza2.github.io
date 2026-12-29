@@ -9,20 +9,21 @@ window.PORTFOLIO_PROJECTS = [
     video: "assets/work/gcash-ad-full.mp4",
     reelWidth: 190,
     inReel: true,
-    summary: "Self-initiated concept motion commercial exploring kinetic typography and product pacing.",
+    summary: "Self initiated concept motion commercial exploring kinetic typography and product pacing.",
     timeline: null
   },
   {
     id: "apo-ni-lola-ad",
-    title: "Apo ni Lola Motion Ad (Concept)",
+    title: "Apo ni Lola Official Brand Reel",
     category: "Motion",
     type: "video",
     poster: "assets/work/apo-ni-lola-ad-poster.webp",
     preview: "assets/work/apo-ni-lola-ad-preview.mp4",
     video: "assets/work/apo-ni-lola-ad-full.mp4",
+    // liveUrl: "https://www.facebook.com/reel/YOUR_REEL_ID_HERE", // Uncomment when official Facebook Reel goes public
     reelWidth: 190,
     inReel: true,
-    summary: "Self-initiated concept ad for a Davao heritage delicacy brand, focused on bold framing and rhythm.",
+    summary: "Commercial brand reel produced for Apo ni Lola, reviewed and approved directly by the owner for official release.",
     timeline: null
   },
   {
@@ -35,7 +36,7 @@ window.PORTFOLIO_PROJECTS = [
     video: "assets/work/rdl-kojic-ad-full.mp4",
     reelWidth: 175,
     inReel: false,
-    summary: "Self-initiated concept product motion spot built for short-form social playback.",
+    summary: "Self initiated concept product motion spot built for short form social playback.",
     timeline: null
   },
   {
@@ -48,7 +49,7 @@ window.PORTFOLIO_PROJECTS = [
     video: "assets/work/emerge-obb-full.mp4",
     reelWidth: 320,
     inReel: true,
-    summary: "Head Organizer and Main Animator. Kinetic 3D typography for venue-scale projection, 350 participants.",
+    summary: "Head Organizer and Main Animator. Kinetic 3D typography for venue scale projection, 350 participants.",
     timeline: "EMERGE Forum 2026 Opening Billboard: Head Organizer and Main Animator"
   },
   {
@@ -62,7 +63,8 @@ window.PORTFOLIO_PROJECTS = [
     video: "assets/work/intended-for-good-v2-full.mp4",
     reelWidth: 145,
     inReel: true,
-    summary: "Talking-head and motion graphic short-form edit repurposed from a long-form church lecture. Part of a short-form series uploaded to the official Facebook page that garnered 5,000+ organic views within just a few hours.",
+    summary: "Facebook Page Admin and Social Media Manager. Talking head and motion graphic short form edit from Noahide Community, Inc. generating 10,000+ organic Facebook views within hours on repurposed lecture reels, activating page monetization.",
+    summaryHtml: "Facebook Page Admin and Social Media Manager. Talking head and motion graphic short form edit for Noahide Community, Inc., generating 10,000+ organic Facebook views <strong class=\"highlight-inline\">within hours</strong> on repurposed lecture reels, activating page monetization.",
     timeline: null
   },
   {
@@ -76,7 +78,8 @@ window.PORTFOLIO_PROJECTS = [
     video: "assets/work/why-corrupt-prosper-blue-full.mp4",
     reelWidth: 145,
     inReel: true,
-    summary: "Talking-head and motion graphic short-form edit repurposed from a long-form church sermon, pairing structured kinetic callouts with speaker pacing. Uploaded to the official Facebook page, reaching 5,000+ organic views within a few hours.",
+    summary: "Facebook Page Admin and Social Media Manager. Talking head and motion graphic short form edit pairing structured kinetic callouts with speaker pacing, generating 10,000+ organic Facebook views within hours on repurposed lecture reels, activating page monetization.",
+    summaryHtml: "Facebook Page Admin and Social Media Manager. Talking head and motion graphic short form edit pairing structured kinetic callouts with speaker pacing, generating 10,000+ organic Facebook views <strong class=\"highlight-inline\">within hours</strong> on repurposed lecture reels, activating page monetization.",
     timeline: null
   },
   {
@@ -90,7 +93,8 @@ window.PORTFOLIO_PROJECTS = [
     video: "assets/work/why-god-sent-the-flood-full.mp4",
     reelWidth: 145,
     inReel: true,
-    summary: "Talking-head and motion graphic short-form edit repurposed from a long-form church lecture with custom typography overlays and retention pacing. Part of the official Facebook rollout that garnered 5,000+ organic views within just a few hours.",
+    summary: "Facebook Page Admin and Social Media Manager. Talking head and motion graphic short form edit with custom typography overlays and retention pacing, generating 10,000+ organic Facebook views within hours on repurposed lecture reels, activating page monetization.",
+    summaryHtml: "Facebook Page Admin and Social Media Manager. Talking head and motion graphic short form edit with custom typography overlays and retention pacing, generating 10,000+ organic Facebook views <strong class=\"highlight-inline\">within hours</strong> on repurposed lecture reels, activating page monetization.",
     timeline: null
   },
   {
@@ -116,7 +120,7 @@ window.PORTFOLIO_PROJECTS = [
     video: "assets/work/dpysp-highlights-full.mp4",
     reelWidth: 230,
     inReel: true,
-    summary: "Technical Production and Media Editor. Official event highlights for a 3-week program with 20 scholars.",
+    summary: "Technical Production and Media Editor. Official event highlights for a 3 week program with 20 scholars.",
     timeline: "DPYSP Mindanao Media, 2025: Technical Production and Media Editor"
   },
   {
@@ -140,7 +144,7 @@ window.PORTFOLIO_PROJECTS = [
     image: "assets/work/icas-2026.webp",
     reelWidth: 240,
     inReel: false,
-    summary: "Technical and Creatives Head. Multi-track AV and live switching for 50+ presentations and 10 keynotes.",
+    summary: "Technical and Creatives Head. Multi track AV and live switching for 50+ presentations and 10 keynotes.",
     timeline: "ICAS 2026: Technical and Creatives Head"
   },
   {
@@ -153,7 +157,7 @@ window.PORTFOLIO_PROJECTS = [
     video: "assets/work/hanukkah-3d-full.mp4",
     reelWidth: 230,
     inReel: true,
-    summary: "Self-initiated 3D character animation study exploring camera movement and lighting.",
+    summary: "Self initiated 3D character animation study exploring camera movement and lighting.",
     timeline: null
   },
   {
@@ -166,7 +170,7 @@ window.PORTFOLIO_PROJECTS = [
     video: "assets/work/bean-3d-full.mp4",
     reelWidth: 200,
     inReel: false,
-    summary: "Self-initiated 3D character animation loop testing comedic timing and expressive motion.",
+    summary: "Self initiated 3D character animation loop testing comedic timing and expressive motion.",
     timeline: null
   },
   {
@@ -208,10 +212,10 @@ window.PORTFOLIO_PROJECTS = [
 ];
 
 window.PORTFOLIO_TIMELINE = [
-  "Educational YouTube Videos, Noahide Academy of Israel: Remote Video Editor and Web Assistant (Sep 2025 - Jan 2026)",
+  "Educational YouTube Videos, Noahide Academy of Israel: Remote Video Editor and Web Assistant (Sep 2025 to Jan 2026)",
   "DPYSP Mindanao Media, 2025: Technical Production and Media Editor",
   "ICAS 2026: Technical and Creatives Head",
-  "YouTube Channel Management, Noahide Community Inc.: Volunteer (2025 - present)",
+  "Facebook Page Admin, Social Media Manager, and YouTube Channel Management, Noahide Community Inc. (2025 to present)",
   "2nd Mindanao Regional Convention Email: Members and Alumni Relations Director",
   "EMERGE Forum 2026 Opening Billboard: Head Organizer and Main Animator"
 ];

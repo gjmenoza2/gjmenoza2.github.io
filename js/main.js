@@ -30,6 +30,8 @@
   const dialogBody = $('db');
   const dialogPrev = $('dprev');
   const dialogNext = $('dnext');
+  const dialogNav = $('dnav');
+  const introTrigger = $('intro-video-trigger');
   const copyBtn = $('copy-email');
   const form = $('form');
 
@@ -56,7 +58,14 @@
     dialogCat.textContent =
       project.type === 'video' ? project.category + ' / Video' : project.category;
     dialogTitle.textContent = project.title;
-    dialogBody.textContent = project.summary;
+    if (project.summaryHtml) {
+      dialogBody.innerHTML = project.summaryHtml;
+    } else {
+      dialogBody.textContent = project.summary;
+    }
+    if (dialogNav) {
+      dialogNav.hidden = false;
+    }
 
     if (project.type === 'video' && project.video) {
       const video = document.createElement('video');
@@ -85,6 +94,58 @@
     renderDialogProject(idx >= 0 ? idx : 0);
     if (lenis) lenis.stop();
     dialog.showModal();
+  }
+
+  function openStandaloneVideo(item, triggerEl) {
+    if (!dialog) return;
+    lastTrigger = triggerEl || document.activeElement;
+    currentProjectIndex = -1;
+
+    const oldVid = dialogMedia.querySelector('video');
+    if (oldVid) {
+      oldVid.pause();
+      oldVid.removeAttribute('src');
+      oldVid.load();
+    }
+
+    dialogMedia.innerHTML = '';
+    dialogCat.textContent = item.category;
+    dialogTitle.textContent = item.title;
+    dialogBody.textContent = item.summary;
+    if (dialogNav) {
+      dialogNav.hidden = true;
+    }
+
+    const video = document.createElement('video');
+    video.src = item.video;
+    video.poster = item.poster || '';
+    video.controls = true;
+    video.setAttribute('controlsList', 'nodownload');
+    video.disablePictureInPicture = true;
+    video.playsInline = true;
+    video.preload = 'metadata';
+    video.addEventListener('contextmenu', (e) => e.preventDefault());
+    dialogMedia.appendChild(video);
+
+    if (lenis) lenis.stop();
+    dialog.showModal();
+    video.play().catch(() => {});
+  }
+
+  if (introTrigger) {
+    introTrigger.addEventListener('click', () => {
+      openStandaloneVideo(
+        {
+          title: 'Gilbert John Meñoza: Video Introduction',
+          category: 'Video Introduction',
+          video: 'assets/work/gjdmenoza-intro-final.mp4',
+          poster: 'assets/work/gjdmenoza-intro-thumb.webp',
+          summary:
+            'A concise 85 second walkthrough of my video editing, motion graphics, live production, and web design workflow.'
+        },
+        introTrigger
+      );
+    });
   }
 
   if (dialog) {
