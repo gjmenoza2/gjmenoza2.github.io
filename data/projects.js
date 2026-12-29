@@ -148,16 +148,18 @@ window.PORTFOLIO_PROJECTS = [
     timeline: "ICAS 2026: Technical and Creatives Head"
   },
   {
-    id: "hanukkah-3d",
-    title: "Hanukkah 3D Animation (Concept)",
+    id: "bdo-pay-concept",
+    title: "BDO Pay Commercial Ad Concept",
     category: "Motion",
-    type: "video",
-    poster: "assets/work/hanukkah-3d-poster.webp",
-    preview: "assets/work/hanukkah-3d-preview.mp4",
-    video: "assets/work/hanukkah-3d-full.mp4",
-    reelWidth: 230,
+    categoryLabel: "Motion / Design",
+    type: "image",
+    poster: "assets/work/bdo-pay-concept.webp",
+    image: "assets/work/bdo-pay-concept.webp",
+    posterFit: "contain",
+    posterBg: "linear-gradient(180deg, #ffffff 0%, #ffffff 32%, #052b61 32%, #052b61 100%)",
+    reelWidth: 250,
     inReel: true,
-    summary: "Self initiated 3D character animation study exploring camera movement and lighting.",
+    summary: "Commercial campaign concept visual created for BDO Pay featuring clean corporate blue and yellow branding, clear hierarchy, and a direct call to action. (Self-initiated spec concept.)",
     timeline: null
   },
   {

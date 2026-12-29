@@ -56,7 +56,8 @@
 
     dialogMedia.innerHTML = '';
     dialogCat.textContent =
-      project.type === 'video' ? project.category + ' / Video' : project.category;
+      project.categoryLabel ||
+      (project.type === 'video' ? project.category + ' / Video' : project.category);
     dialogTitle.textContent = project.title;
     if (project.summaryHtml) {
       dialogBody.innerHTML = project.summaryHtml;
@@ -326,6 +327,12 @@
       if (p.posterPosition) {
         img.style.objectPosition = p.posterPosition;
       }
+      if (p.posterFit) {
+        img.style.objectFit = p.posterFit;
+      }
+      if (p.posterBg) {
+        mediaClip.style.background = p.posterBg;
+      }
 
       const sheen = document.createElement('div');
       sheen.className = 'tile-sheen';
@@ -354,7 +361,8 @@
 
       const cat = document.createElement('span');
       cat.className = 'tile-cat';
-      cat.textContent = p.type === 'video' ? p.category + ' / Video' : p.category;
+      cat.textContent =
+        p.categoryLabel || (p.type === 'video' ? p.category + ' / Video' : p.category);
 
       metaTop.append(num, cat);
 
